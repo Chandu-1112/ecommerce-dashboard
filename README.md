@@ -57,6 +57,7 @@ The chatbot converts questions into SQL queries using Google Gemini and executes
 ---
 
 ## Database Schema
+--> You can simply import ecommerce_database.sql
 
 ### customers
 
